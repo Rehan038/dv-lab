@@ -35,7 +35,3 @@ def test_convert_rejects_text(client):
 def test_health(client):
     response = client.get("/healthz")
     assert response.get_json()["status"] == "ok"
-
-
-def test_deliberate_failure():
-    assert celsius_to_fahrenheit(0) == 0
