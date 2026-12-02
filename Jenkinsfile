@@ -44,7 +44,7 @@ pipeline {
         stage('Smoke Test') {
             steps {
                 sh '''
-                    curl --retry 5 --retry-connrefused --retry-delay 2 -fsS \
+                    curl --retry 5 --retry-all-errors --retry-delay 2 -fsS \
                         http://host.docker.internal:$HOST_PORT/healthz
                 '''
             }

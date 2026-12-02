@@ -74,7 +74,7 @@ jobs:
         run: docker run -d --name ci-demo -p 8080:5000 $IMAGE:${{ github.sha }}
       - name: Smoke test
         run: |
-          curl --retry 5 --retry-connrefused --retry-delay 2 -fsS \
+          curl --retry 5 --retry-all-errors --retry-delay 2 -fsS \
             http://localhost:8080/healthz
           curl -fsS "http://localhost:8080/api/convert?c=100"
       - name: Deployment summary
