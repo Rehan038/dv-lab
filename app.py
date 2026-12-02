@@ -17,7 +17,7 @@ def home():
     return (
         "<html><body style='font-family:sans-serif;text-align:center;"
         "margin-top:60px'>"
-        "<h1>DevOps CI/CD Demo - v3</h1>"
+        "<h1>DevOps CI/CD Demo - v4</h1>"
         f"<p>Version: <b>{VERSION}</b></p>"
         f"<p style='color:#888'>Served by {socket.gethostname()}</p>"
         "</body></html>"
